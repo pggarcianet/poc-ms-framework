@@ -1,0 +1,104 @@
+{
+  "Conversations": {
+    "1e674b12-f835-4ead-86ff-304aa4017a05": [
+      {
+        "MessageId": "aaebc78f-a077-46a9-b69f-684c8fce0f4a",
+        "Role": "user",
+        "Content": "i need a ride from 161 ocean drive miami beach to",
+        "Timestamp": "2025-11-28T00:38:05.4552372Z"
+      },
+      {
+        "MessageId": "chatcmpl-CggmpuZMXlCxe9glCVXRDWnAs8e0P",
+        "Role": "assistant",
+        "Content": "",
+        "Timestamp": "2025-11-28T00:38:05.4552379Z"
+      },
+      {
+        "MessageId": "145e36b341f54384a0b476eb6ac42b6d",
+        "Role": "tool",
+        "Content": "",
+        "Timestamp": "2025-11-28T00:38:05.4552382Z"
+      },
+      {
+        "MessageId": "chatcmpl-CggmqtXwymagR4G8W6aWe4iuHYcv1",
+        "Role": "assistant",
+        "Content": "Could you please provide your drop-off location?",
+        "Timestamp": "2025-11-28T00:38:05.4552407Z"
+      }
+    ],
+    "6a9f0586-5360-4b69-9bbb-b7552ac81b38": [
+      {
+        "MessageId": "ddfa6fd3-8941-4920-8f87-bbb9e39d284d",
+        "Role": "user",
+        "Content": "i need a ride from 161 ocean drive miami beach to",
+        "Timestamp": "2025-11-28T00:38:23.0559553Z"
+      },
+      {
+        "MessageId": "159cece9-d462-4859-99d7-0238dd03d331",
+        "Role": "user",
+        "Content": "Could you please provide your drop-off location?",
+        "Timestamp": "2025-11-28T00:38:23.0559558Z"
+      },
+      {
+        "MessageId": "8816cddd-13b6-417b-acd8-a2a53e55fd07",
+        "Role": "user",
+        "Content": "1675 meridian ave miami beach",
+        "Timestamp": "2025-11-28T00:38:23.0559562Z"
+      },
+      {
+        "MessageId": "chatcmpl-Cggn3uQyMRLZFb9rEsRWhkDd34EdK",
+        "Role": "assistant",
+        "Content": "",
+        "Timestamp": "2025-11-28T00:38:23.0559565Z"
+      },
+      {
+        "MessageId": "ef9821bb71ac4cb5b619bbcad044f112",
+        "Role": "tool",
+        "Content": "",
+        "Timestamp": "2025-11-28T00:38:23.0559567Z"
+      },
+      {
+        "MessageId": "chatcmpl-Cggn4viaxGWsJszQhKoK6f6C0HE4z",
+        "Role": "assistant",
+        "Content": "",
+        "Timestamp": "2025-11-28T00:38:23.0559585Z"
+      },
+      {
+        "MessageId": "beb2e044c2a141e4a5b2065c7bebc833",
+        "Role": "tool",
+        "Content": "",
+        "Timestamp": "2025-11-28T00:38:23.0559588Z"
+      },
+      {
+        "MessageId": "chatcmpl-Cggn56SP2gHf2fW3qsUfvG4cu6yBS",
+        "Role": "assistant",
+        "Content": "",
+        "Timestamp": "2025-11-28T00:38:23.055959Z"
+      },
+      {
+        "MessageId": "beb2e044c2a141e4a5b2065c7bebc833",
+        "Role": "tool",
+        "Content": "",
+        "Timestamp": "2025-11-28T00:38:23.0559592Z"
+      },
+      {
+        "MessageId": "chatcmpl-Cggn6fD51IceCkF1wYwbC69wGvjKy",
+        "Role": "assistant",
+        "Content": "",
+        "Timestamp": "2025-11-28T00:38:23.0559596Z"
+      },
+      {
+        "MessageId": "beb2e044c2a141e4a5b2065c7bebc833",
+        "Role": "tool",
+        "Content": "",
+        "Timestamp": "2025-11-28T00:38:23.0559599Z"
+      },
+      {
+        "MessageId": "chatcmpl-Cggn7lXFjD7uYXMWpRCWX6BSyRBqJ",
+        "Role": "assistant",
+        "Content": "Your ride has been successfully booked! Here are the details:\n\n- **Pickup Location**: 161 Ocean Drive, Miami Beach, FL\n- **Drop-off Location**: 1675 Meridian Ave, Miami Beach, FL\n- **Service Provider**: Uber\n- **Driver\u0027s Name**: John Smith\n- **Car**: Ford Falcon (License Plate: AZS716)\n- **Estimated Arrival Time**: 12 minutes\n- **Estimated Cost**: $22.02\n\nSafe travels!",
+        "Timestamp": "2025-11-28T00:38:23.0559603Z"
+      }
+    ]
+  }
+}

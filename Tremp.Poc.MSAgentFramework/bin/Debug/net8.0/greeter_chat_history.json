@@ -1,0 +1,44 @@
+{
+  "Conversations": {
+    "cb57402d-3a43-4d78-8655-069a14448a4b": [
+      {
+        "MessageId": "ecf92932-8018-42cb-8cac-8414b0a37799",
+        "Role": "user",
+        "Content": "i need a ride from 161 ocean drive miami beach to",
+        "Timestamp": "2025-11-28T00:38:04.5918001Z"
+      },
+      {
+        "MessageId": "chatcmpl-CggmpuZMXlCxe9glCVXRDWnAs8e0P",
+        "Role": "assistant",
+        "Content": "",
+        "Timestamp": "2025-11-28T00:38:04.5920374Z"
+      }
+    ],
+    "b1ebba2f-5619-42cb-b2ab-dfe90d7a5068": [
+      {
+        "MessageId": "c6dd5021-4996-472c-ab33-2d12508af6df",
+        "Role": "user",
+        "Content": "i need a ride from 161 ocean drive miami beach to",
+        "Timestamp": "2025-11-28T00:38:18.6568707Z"
+      },
+      {
+        "MessageId": "2e2f0bdd-f7f6-4cf2-8cbc-7e1169592ba0",
+        "Role": "user",
+        "Content": "Could you please provide your drop-off location?",
+        "Timestamp": "2025-11-28T00:38:18.6568726Z"
+      },
+      {
+        "MessageId": "b01282e9-d089-47bd-bb41-6636004b85a1",
+        "Role": "user",
+        "Content": "1675 meridian ave miami beach",
+        "Timestamp": "2025-11-28T00:38:18.6568731Z"
+      },
+      {
+        "MessageId": "chatcmpl-Cggn3uQyMRLZFb9rEsRWhkDd34EdK",
+        "Role": "assistant",
+        "Content": "",
+        "Timestamp": "2025-11-28T00:38:18.6568747Z"
+      }
+    ]
+  }
+}

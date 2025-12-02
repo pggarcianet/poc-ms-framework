@@ -12,7 +12,7 @@ namespace Tremp.Poc.MSAgentFramework;
 
 static class Program
 {
-    private const string API_KEY = "XXXXXX";
+    private const string API_KEY = "xxxxxxxxxxxxxxxxxxx";
     private const string MODEL = "gpt-4o";
 
     private const string UserRunId = "demo-user-1";

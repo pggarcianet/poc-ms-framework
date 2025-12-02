@@ -1,52 +1,15 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{5829810F-1180-47FF-893E-7D2A1584FBB5}|Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework.csproj|c:\\pgarcia\\personal\\tremp\\tremp.poc.msagentframework\\tremp.poc.msagentframework\\lambdaemulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5829810F-1180-47FF-893E-7D2A1584FBB5}|Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework.csproj|solutionrelative:tremp.poc.msagentframework\\lambdaemulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5829810F-1180-47FF-893E-7D2A1584FBB5}|Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework.csproj|c:\\pgarcia\\personal\\tremp\\tremp.poc.msagentframework\\tremp.poc.msagentframework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5829810F-1180-47FF-893E-7D2A1584FBB5}|Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework.csproj|solutionrelative:tremp.poc.msagentframework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5829810F-1180-47FF-893E-7D2A1584FBB5}|Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework.csproj|c:\\pgarcia\\personal\\tremp\\tremp.poc.msagentframework\\tremp.poc.msagentframework\\agents\\ridetool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5829810F-1180-47FF-893E-7D2A1584FBB5}|Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework.csproj|solutionrelative:tremp.poc.msagentframework\\agents\\ridetool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5829810F-1180-47FF-893E-7D2A1584FBB5}|Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework.csproj|c:\\pgarcia\\personal\\tremp\\tremp.poc.msagentframework\\tremp.poc.msagentframework\\agents\\workflowfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5829810F-1180-47FF-893E-7D2A1584FBB5}|Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework.csproj|solutionrelative:tremp.poc.msagentframework\\agents\\workflowfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5829810F-1180-47FF-893E-7D2A1584FBB5}|Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework.csproj|c:\\pgarcia\\personal\\tremp\\tremp.poc.msagentframework\\tremp.poc.msagentframework\\entities\\locationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5829810F-1180-47FF-893E-7D2A1584FBB5}|Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework.csproj|solutionrelative:tremp.poc.msagentframework\\entities\\locationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5829810F-1180-47FF-893E-7D2A1584FBB5}|Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework.csproj|c:\\pgarcia\\personal\\tremp\\tremp.poc.msagentframework\\tremp.poc.msagentframework\\dependencyinyection\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5829810F-1180-47FF-893E-7D2A1584FBB5}|Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework.csproj|solutionrelative:tremp.poc.msagentframework\\dependencyinyection\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5829810F-1180-47FF-893E-7D2A1584FBB5}|Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework.csproj|c:\\pgarcia\\personal\\tremp\\tremp.poc.msagentframework\\tremp.poc.msagentframework\\services\\rideservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5829810F-1180-47FF-893E-7D2A1584FBB5}|Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework.csproj|solutionrelative:tremp.poc.msagentframework\\services\\rideservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5829810F-1180-47FF-893E-7D2A1584FBB5}|Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework.csproj|c:\\pgarcia\\personal\\tremp\\tremp.poc.msagentframework\\tremp.poc.msagentframework\\entities\\rideresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5829810F-1180-47FF-893E-7D2A1584FBB5}|Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework.csproj|solutionrelative:tremp.poc.msagentframework\\entities\\rideresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5829810F-1180-47FF-893E-7D2A1584FBB5}|Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework.csproj|c:\\pgarcia\\personal\\tremp\\tremp.poc.msagentframework\\tremp.poc.msagentframework\\conversationstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5829810F-1180-47FF-893E-7D2A1584FBB5}|Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework.csproj|solutionrelative:tremp.poc.msagentframework\\conversationstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "WorkspaceRootPath": "C:\\Extrimian\\poc-ms-framework\\",
+  "Documents": [],
   "DocumentGroupContainers": [
     {
-      "Orientation": 1,
+      "Orientation": 0,
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedHeight": 200,
-          "SelectedChildIndex": 77,
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -355,123 +318,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "LambdaEmulator.cs",
-              "DocumentMoniker": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework\\LambdaEmulator.cs",
-              "RelativeDocumentMoniker": "Tremp.Poc.MSAgentFramework\\LambdaEmulator.cs",
-              "ToolTip": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework\\LambdaEmulator.cs",
-              "RelativeToolTip": "Tremp.Poc.MSAgentFramework\\LambdaEmulator.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAIAwwCoAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-02T00:29:06.548Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ServiceCollectionExtensions.cs",
-              "DocumentMoniker": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework\\DependencyInyection\\ServiceCollectionExtensions.cs",
-              "RelativeDocumentMoniker": "Tremp.Poc.MSAgentFramework\\DependencyInyection\\ServiceCollectionExtensions.cs",
-              "ToolTip": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework\\DependencyInyection\\ServiceCollectionExtensions.cs",
-              "RelativeToolTip": "Tremp.Poc.MSAgentFramework\\DependencyInyection\\ServiceCollectionExtensions.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-28T14:14:32.151Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "RideTool.cs",
-              "DocumentMoniker": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework\\Agents\\RideTool.cs",
-              "RelativeDocumentMoniker": "Tremp.Poc.MSAgentFramework\\Agents\\RideTool.cs",
-              "ToolTip": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework\\Agents\\RideTool.cs",
-              "RelativeToolTip": "Tremp.Poc.MSAgentFramework\\Agents\\RideTool.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBAAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-28T14:05:39.026Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "WorkflowFactory.cs",
-              "DocumentMoniker": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework\\Agents\\WorkflowFactory.cs",
-              "RelativeDocumentMoniker": "Tremp.Poc.MSAgentFramework\\Agents\\WorkflowFactory.cs",
-              "ToolTip": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework\\Agents\\WorkflowFactory.cs",
-              "RelativeToolTip": "Tremp.Poc.MSAgentFramework\\Agents\\WorkflowFactory.cs",
-              "ViewState": "AgIAADAAAAAAAAAAAAAqwEwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-28T14:04:07.307Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "RideResult.cs",
-              "DocumentMoniker": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework\\Entities\\RideResult.cs",
-              "RelativeDocumentMoniker": "Tremp.Poc.MSAgentFramework\\Entities\\RideResult.cs",
-              "ToolTip": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework\\Entities\\RideResult.cs",
-              "RelativeToolTip": "Tremp.Poc.MSAgentFramework\\Entities\\RideResult.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-28T13:52:09.148Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "LocationResult.cs",
-              "DocumentMoniker": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework\\Entities\\LocationResult.cs",
-              "RelativeDocumentMoniker": "Tremp.Poc.MSAgentFramework\\Entities\\LocationResult.cs",
-              "ToolTip": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework\\Entities\\LocationResult.cs",
-              "RelativeToolTip": "Tremp.Poc.MSAgentFramework\\Entities\\LocationResult.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-28T13:51:58.552Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework\\Program.cs",
-              "RelativeDocumentMoniker": "Tremp.Poc.MSAgentFramework\\Program.cs",
-              "ToolTip": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework\\Program.cs",
-              "RelativeToolTip": "Tremp.Poc.MSAgentFramework\\Program.cs",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAmwBsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T18:32:13.161Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "RideService.cs",
-              "DocumentMoniker": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework\\Services\\RideService.cs",
-              "RelativeDocumentMoniker": "Tremp.Poc.MSAgentFramework\\Services\\RideService.cs",
-              "ToolTip": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework\\Services\\RideService.cs",
-              "RelativeToolTip": "Tremp.Poc.MSAgentFramework\\Services\\RideService.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAsAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-28T14:16:07.338Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ConversationStore.cs",
-              "DocumentMoniker": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework\\ConversationStore.cs",
-              "RelativeDocumentMoniker": "Tremp.Poc.MSAgentFramework\\ConversationStore.cs",
-              "ToolTip": "C:\\Pgarcia\\Personal\\Tremp\\Tremp.Poc.MSAgentFramework\\Tremp.Poc.MSAgentFramework\\ConversationStore.cs",
-              "RelativeToolTip": "Tremp.Poc.MSAgentFramework\\ConversationStore.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAYwCAAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-27T17:55:46.87Z",
-              "EditorCaption": ""
             }
           ]
         }
